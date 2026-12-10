@@ -121,7 +121,7 @@ TP-Perceptron-Rosenblatt/
 **Hiba Bentani**
 
 Université Sultan Moulay Slimane — École Supérieure d'Éducation et de Formation (ESEF), Béni Mellal  
-Travaux pratiques / Travaux dirigés : Machine Learning / Réseaux de Neurones  
+Travaux pratiques / Travaux dirigés : Deep Learming  
 Encadré par : **Mr. Lhoussaine Daoudi**  
 
 **Sujet :** Le Perceptron de Frank Rosenblatt (1958).
